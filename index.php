@@ -351,14 +351,6 @@ unset($_SESSION['message'], $_SESSION['message_type']);
                     </div>
                 </div>
 
-                <div class="or-divider">
-                    <span>ATAU</span>
-                </div>
-
-                <div class="url-input-section">
-                    <input type="url" class="url-input" name="image_url" id="imageUrl" placeholder="Masukkan URL gambar...">
-                </div>
-
                 <div class="loading" id="loading">
                     <div class="spinner"></div>
                     <p style="margin-top: 15px; color: #666;">Sedang menganalisis gambar...</p>
